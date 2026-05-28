@@ -1,0 +1,1059 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Monicah Mburu — Fractional Operations & Finance Systems</title>
+<meta name="description" content="Fractional Operations & Finance Specialist for founder-led remote teams. Books cleaned, workflows automated, dashboards built. MSc Financial Engineering · Virtually Versed trained.">
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400;1,500&family=DM+Sans:wght@300;400;500&display=swap" rel="stylesheet">
+<style>
+*,*::before,*::after{box-sizing:border-box;margin:0;padding:0}
+:root{
+  --cream:#faf8f4;--warm:#f2ede4;--warm2:#e8e0d3;
+  --dark:#1e1a15;--dark2:#2a241c;
+  --ink:#8a6445;--ink2:#b08060;--ink-pale:#f0e8df;--ink-border:rgba(138,100,69,0.22);
+  --text:#3a3028;--text2:#7a6a5a;--text3:#b0a090;--border:rgba(58,48,40,0.1);
+  --green:#2d6a4f;--green-pale:rgba(45,106,79,0.08);--green-border:rgba(45,106,79,0.2);
+  --serif:'Cormorant Garamond',Georgia,serif;--sans:'DM Sans',system-ui,sans-serif;
+  --r:14px;--r-sm:8px;
+}
+html{scroll-behavior:smooth}
+body{font-family:var(--sans);background:var(--cream);color:var(--text);line-height:1.7;-webkit-font-smoothing:antialiased;overflow-x:hidden}
+@keyframes fadeUp{from{opacity:0;transform:translateY(24px)}to{opacity:1;transform:translateY(0)}}
+@keyframes blink{0%,100%{opacity:1}50%{opacity:.3}}
+@keyframes spin{to{transform:rotate(360deg)}}
+.reveal{opacity:0;transform:translateY(22px);transition:opacity 0.6s ease,transform 0.6s ease}
+.reveal.on{opacity:1;transform:none}
+
+/* ── NAV ── */
+nav{position:fixed;top:0;left:0;right:0;z-index:200;height:62px;display:flex;align-items:center;justify-content:space-between;padding:0 2.5rem;transition:background 0.3s,border-bottom 0.3s}
+nav.solid{background:rgba(250,248,244,0.97);backdrop-filter:blur(18px);border-bottom:1px solid var(--border)}
+.logo{font-family:var(--serif);font-size:1.15rem;font-weight:600;color:var(--dark);text-decoration:none;cursor:pointer}
+.logo em{font-style:italic;color:var(--ink)}
+.nav-links{display:flex;gap:0.2rem;list-style:none}
+.nav-links a{font-size:0.77rem;color:var(--text2);text-decoration:none;padding:0.38rem 0.8rem;border-radius:100px;transition:all 0.2s;white-space:nowrap;cursor:pointer}
+.nav-links a:hover,.nav-links a.active{color:var(--dark);background:var(--warm)}
+.nav-links a.active{font-weight:500}
+.nav-spot{background:var(--ink-pale);border:1px solid var(--ink-border);color:var(--ink);font-size:0.68rem;font-weight:500;padding:0.28rem 0.75rem;border-radius:100px;white-space:nowrap;display:inline-flex;align-items:center;gap:0.35rem}
+.nav-spot-dot{width:5px;height:5px;border-radius:50%;background:var(--ink);animation:blink 2s infinite}
+.nav-cta{background:var(--dark);color:var(--cream);font-family:var(--sans);font-size:0.76rem;font-weight:500;padding:0.42rem 1.1rem;border-radius:100px;text-decoration:none;transition:background 0.2s;white-space:nowrap;display:inline-flex;align-items:center;min-height:36px}
+.nav-cta:hover{background:var(--ink)}
+.hamburger{display:none;flex-direction:column;gap:5px;cursor:pointer;padding:4px;border:none;background:none;min-width:48px;min-height:48px;align-items:center;justify-content:center}
+.hamburger span{width:20px;height:1.5px;background:var(--dark);border-radius:2px;transition:all 0.3s;display:block}
+.mob-menu{display:none;position:fixed;top:62px;inset-x:0;background:rgba(250,248,244,0.98);backdrop-filter:blur(18px);border-bottom:1px solid var(--border);z-index:199;padding:1.5rem 2.5rem 2rem;flex-direction:column;gap:0.25rem}
+.mob-menu.open{display:flex}
+.mob-menu a{font-size:0.9rem;color:var(--text2);text-decoration:none;padding:0.65rem 0;border-bottom:1px solid var(--border);transition:color 0.2s;cursor:pointer;min-height:52px;display:flex;align-items:center}
+.mob-menu a:hover{color:var(--ink)}
+.mob-menu a:last-child{border:none}
+.mob-cta{margin-top:0.75rem;display:flex!important;align-items:center!important;justify-content:center!important;background:var(--dark);color:var(--cream)!important;padding:0.75rem!important;border-radius:100px;font-weight:500;border:none!important;min-height:52px!important}
+
+/* ── PAGES ── */
+.page{display:none;padding-top:62px;min-height:100vh}
+.page.active{display:block}
+.wrap{max-width:1100px;margin:0 auto;padding:0 2.5rem}
+section{padding:5rem 0}
+
+/* ── TYPE ── */
+.eyebrow{font-size:0.67rem;font-weight:500;letter-spacing:0.14em;text-transform:uppercase;color:var(--ink);display:block;margin-bottom:0.85rem}
+h1{font-family:var(--serif);font-size:clamp(2.2rem,4vw,3.8rem);font-weight:500;line-height:1.08;letter-spacing:-0.02em;color:var(--dark)}
+h1 em{font-style:italic;color:var(--ink)}
+h2{font-family:var(--serif);font-size:clamp(1.9rem,3.5vw,2.8rem);font-weight:500;line-height:1.15;color:var(--dark);letter-spacing:-0.01em}
+h2 em{font-style:italic;color:var(--ink)}
+h3{font-family:var(--serif);font-size:1.2rem;font-weight:500;color:var(--dark)}
+.sub{font-size:0.95rem;color:var(--text2);font-weight:300;line-height:1.85;max-width:540px;margin-top:0.75rem}
+
+/* ── BUTTONS ── */
+.btn{background:var(--dark);color:var(--cream);font-family:var(--sans);font-size:0.85rem;font-weight:500;padding:0.85rem 1.9rem;border-radius:100px;text-decoration:none;display:inline-flex;align-items:center;justify-content:center;transition:background 0.2s,transform 0.15s;cursor:pointer;min-height:48px;border:none}
+.btn:hover{background:var(--ink);transform:translateY(-1px)}
+.btn-ghost{border:1px solid var(--border);color:var(--text2);font-size:0.85rem;padding:0.85rem 1.9rem;border-radius:100px;text-decoration:none;display:inline-flex;align-items:center;justify-content:center;transition:all 0.2s;background:none;cursor:pointer;min-height:48px}
+.btn-ghost:hover{border-color:var(--ink);color:var(--ink)}
+.btn-inv{background:var(--ink);color:#fff;font-family:var(--sans);font-size:0.85rem;font-weight:500;padding:0.85rem 1.9rem;border-radius:100px;text-decoration:none;display:inline-flex;align-items:center;justify-content:center;transition:opacity 0.2s,transform 0.15s;min-height:48px}
+.btn-inv:hover{opacity:0.85;transform:translateY(-1px)}
+.btn-ghost-inv{border:1px solid rgba(255,255,255,0.15);color:rgba(255,255,255,0.65);font-size:0.85rem;padding:0.85rem 1.9rem;border-radius:100px;text-decoration:none;display:inline-flex;align-items:center;justify-content:center;transition:all 0.2s;min-height:48px}
+.btn-ghost-inv:hover{border-color:rgba(255,255,255,0.35);color:#fff}
+
+/* ── HERO ── */
+.hero-wrap{padding:5rem 2.5rem 4rem;max-width:1100px;margin:0 auto}
+.hero-heading{margin-bottom:2.5rem;text-align:center}
+.hero-bottom{display:grid;grid-template-columns:1fr 1fr;gap:3rem;align-items:stretch}
+.hero-badge{display:inline-flex;align-items:center;gap:0.5rem;background:var(--ink-pale);border:1px solid var(--ink-border);color:var(--ink);font-size:0.7rem;font-weight:500;padding:0.32rem 0.85rem;border-radius:100px;letter-spacing:0.07em;text-transform:uppercase;margin-bottom:1.75rem;animation:fadeUp 0.6s ease both}
+.hero-badge-dot{width:6px;height:6px;border-radius:50%;background:var(--ink);animation:blink 2s infinite}
+.hero-for{display:inline-flex;align-items:flex-start;gap:0.5rem;background:var(--warm);border:1px solid var(--border);border-radius:var(--r-sm);padding:0.75rem 1rem;margin-top:1rem;font-size:0.78rem;color:var(--text2);line-height:1.6;max-width:460px;animation:fadeUp 0.7s 0.25s ease both}
+.hero-for strong{color:var(--text);font-weight:500;display:block;margin-bottom:0.1rem}
+.hero-desc{font-size:0.95rem;color:var(--text2);margin-top:1.25rem;max-width:490px;font-weight:300;line-height:1.85;animation:fadeUp 0.7s 0.2s ease both}
+.hero-actions{display:flex;gap:0.75rem;flex-wrap:wrap;margin-top:1.75rem;animation:fadeUp 0.7s 0.3s ease both}
+.hero-trust{display:flex;gap:1.5rem;flex-wrap:wrap;margin-top:1.1rem;animation:fadeUp 0.7s 0.38s ease both;padding-top:1.25rem;border-top:1px solid var(--border)}
+.trust-item{display:flex;align-items:center;gap:0.4rem;font-size:0.71rem;color:var(--text3)}
+.trust-dot{width:4px;height:4px;border-radius:50%;background:var(--ink);opacity:0.5}
+.hero-proof{display:flex;gap:2.5rem;margin-top:1.5rem;flex-wrap:wrap;animation:fadeUp 0.7s 0.45s ease both}
+.pnum{font-family:var(--serif);font-size:2.1rem;font-weight:600;color:var(--ink);line-height:1}
+.plbl{font-size:0.69rem;color:var(--text3);margin-top:0.2rem;line-height:1.45}
+.plbl-attr{font-size:0.6rem;opacity:0.7;display:block;margin-top:0.08rem}
+.hero-video-wrap{animation:fadeUp 0.8s 0.25s ease both;display:flex;flex-direction:column;gap:1rem}
+.video-outer{background:var(--dark2);border-radius:var(--r);overflow:hidden;border:1px solid rgba(255,255,255,0.06);box-shadow:0 20px 60px rgba(30,26,21,0.18);flex:1}
+.video-responsive{position:relative;padding-bottom:56.25%;height:0;overflow:hidden}
+.video-responsive iframe{position:absolute;top:0;left:0;width:100%;height:100%;border:0}
+.hero-video-caption{font-size:0.71rem;color:var(--text3);text-align:center}
+
+/* ── SIGNAL BAR ── */
+.signal-bar{background:var(--dark);padding:0.75rem 0}
+.signal-inner{display:flex;align-items:center;justify-content:center;gap:2.5rem;flex-wrap:wrap;max-width:1100px;margin:0 auto;padding:0 2.5rem}
+.sig-item{display:flex;align-items:center;gap:0.5rem;font-size:0.71rem;color:rgba(255,255,255,0.35)}
+.sig-dot{width:3px;height:3px;border-radius:50%;background:var(--ink2);opacity:0.6}
+
+/* ── VV BANNER ── */
+.vv-banner{background:var(--dark2);border:1px solid rgba(138,100,69,0.25);border-radius:var(--r);padding:1.25rem 1.75rem;display:flex;align-items:center;gap:1.25rem;margin-top:1.5rem;animation:fadeUp 0.7s 0.5s ease both;flex-wrap:wrap}
+.vv-badge{background:var(--ink-pale);border:1px solid var(--ink-border);border-radius:var(--r-sm);padding:0.5rem 0.85rem;font-size:0.65rem;font-weight:600;letter-spacing:0.08em;text-transform:uppercase;color:var(--ink);white-space:nowrap;flex-shrink:0}
+.vv-text{font-size:0.78rem;color:rgba(255,255,255,0.38);line-height:1.65;font-weight:300}
+.vv-text strong{color:rgba(255,255,255,0.72);font-weight:500}
+
+/* ── WHAT / ENGAGEMENT ── */
+.what-section{background:var(--warm);padding:6rem 0}
+.what-grid{display:grid;grid-template-columns:1fr 1fr;gap:1.15rem;margin-top:3rem}
+.what-card{border-radius:var(--r);padding:2rem}
+.what-card.project{background:#fff;border:1px solid var(--border);position:relative;overflow:hidden}
+.what-card.project::before{content:'';position:absolute;top:0;left:0;right:0;height:2px;background:linear-gradient(90deg,var(--ink),var(--ink2))}
+.what-card.retainer{background:var(--dark);border:1px solid rgba(255,255,255,0.05);position:relative;overflow:hidden}
+.what-card.retainer::before{content:'';position:absolute;top:0;left:0;right:0;height:2px;background:linear-gradient(90deg,var(--green),#4a9070)}
+.what-card-label{font-size:0.62rem;font-weight:600;letter-spacing:0.13em;text-transform:uppercase;margin-bottom:0.85rem;display:block}
+.what-card.project .what-card-label{color:var(--ink)}
+.what-card.retainer .what-card-label{color:rgba(255,255,255,0.28)}
+.what-card h3{font-size:1.2rem;margin-bottom:0.6rem;line-height:1.25}
+.what-card.project h3{color:var(--dark)}
+.what-card.retainer h3{color:#fff}
+.what-card.retainer h3 em{color:var(--ink2);font-style:italic}
+.what-card p{font-size:0.81rem;line-height:1.8;font-weight:300;margin-bottom:1.1rem}
+.what-card.project p{color:var(--text2)}
+.what-card.retainer p{color:rgba(255,255,255,0.35)}
+.what-list{list-style:none;display:flex;flex-direction:column;gap:0.45rem}
+.what-list li{font-size:0.78rem;line-height:1.5;display:flex;align-items:flex-start;gap:0.6rem}
+.what-card.project .what-list li{color:var(--text2)}
+.what-card.retainer .what-list li{color:rgba(255,255,255,0.32)}
+.what-list li span:first-child{flex-shrink:0;color:var(--ink);font-weight:500}
+.what-card.retainer .what-list li span:first-child{color:var(--ink2)}
+.what-bridge{background:var(--dark);border-radius:var(--r);padding:1.5rem 2rem;margin-top:1.15rem;display:flex;align-items:center;gap:1.5rem;flex-wrap:wrap}
+.bridge-arrow{font-size:1.25rem;color:var(--ink2);flex-shrink:0}
+.bridge-text p{font-size:0.82rem;color:rgba(255,255,255,0.4);line-height:1.7;font-weight:300}
+.bridge-text strong{color:rgba(255,255,255,0.7);font-weight:500}
+
+/* ── PROBLEM ── */
+.problem-section{background:var(--dark);padding:6rem 0}
+.problem-section .eyebrow{color:rgba(255,255,255,0.28)}
+.problem-section h2{color:#fff;text-align:center;max-width:560px;margin:0 auto}
+.problem-section h2 em{color:var(--ink2)}
+.problem-intro{color:rgba(255,255,255,0.38);font-size:0.88rem;font-weight:300;max-width:520px;margin:0.75rem auto 3rem;line-height:1.85;text-align:center}
+.problem-grid{display:grid;grid-template-columns:1fr 1fr;gap:2px;background:rgba(255,255,255,0.04);border:1px solid rgba(255,255,255,0.04);border-radius:var(--r);overflow:hidden}
+.prob-item{padding:2.25rem;background:var(--dark2);transition:background 0.2s}
+.prob-item:hover{background:rgba(255,255,255,0.02)}
+.prob-n{font-family:var(--serif);font-size:2.5rem;font-weight:600;color:rgba(255,255,255,0.04);line-height:1;margin-bottom:0.5rem}
+.prob-item h3{font-size:0.88rem;font-weight:500;color:rgba(255,255,255,0.78);margin-bottom:0.45rem;font-family:var(--sans);line-height:1.4}
+.prob-item p{font-size:0.79rem;color:rgba(255,255,255,0.32);line-height:1.75;font-weight:300}
+
+/* ── PRICING ── */
+.pricing-section{background:var(--cream);padding:6rem 0}
+.pricing-launch-banner{background:var(--dark2);border:1px solid rgba(138,100,69,0.3);border-radius:var(--r);padding:1.25rem 1.75rem;display:flex;align-items:flex-start;gap:1rem;margin-bottom:2.5rem}
+.launch-icon{font-size:1.1rem;flex-shrink:0;margin-top:0.1rem}
+.launch-text strong{display:block;font-size:0.85rem;color:#fff;font-weight:500;margin-bottom:0.25rem}
+.launch-text p{font-size:0.78rem;color:rgba(255,255,255,0.4);line-height:1.65;font-weight:300}
+.launch-text span{background:var(--ink-pale);border:1px solid var(--ink-border);color:var(--ink);font-size:0.67rem;font-weight:600;padding:0.18rem 0.55rem;border-radius:100px;margin-left:0.35rem;letter-spacing:0.06em}
+.pricing-grid{display:grid;grid-template-columns:1fr 1fr;gap:1.5rem;margin-top:3rem}
+.price-card{background:#fff;border:1px solid var(--border);border-radius:var(--r);overflow:hidden;position:relative}
+.price-card::before{content:'';position:absolute;top:0;left:0;right:0;height:3px}
+.price-card.project::before{background:linear-gradient(90deg,var(--ink),var(--ink2))}
+.price-card.retainer::before{background:linear-gradient(90deg,var(--green),#4a9070)}
+.price-card-header{padding:1.75rem 2rem 1.5rem;border-bottom:1px solid var(--border)}
+.price-badge{display:inline-flex;align-items:center;font-size:0.62rem;font-weight:600;padding:0.22rem 0.65rem;border-radius:100px;letter-spacing:0.08em;text-transform:uppercase;margin-bottom:0.85rem}
+.price-card.project .price-badge{background:var(--ink-pale);color:var(--ink);border:1px solid var(--ink-border)}
+.price-card.retainer .price-badge{background:var(--green-pale);color:var(--green);border:1px solid var(--green-border)}
+.price-card h3{font-size:1.35rem;color:var(--dark);margin-bottom:0.35rem;line-height:1.2}
+.price-card-sub{font-size:0.79rem;color:var(--text2);font-weight:300;line-height:1.65}
+.price-amount{padding:1.25rem 2rem;border-bottom:1px solid var(--border)}
+.price-num{font-family:var(--serif);font-size:2.8rem;font-weight:600;color:var(--dark);line-height:1}
+.price-per{font-size:0.78rem;color:var(--text2);margin-left:0.35rem}
+.price-note{font-size:0.67rem;color:var(--text3);display:block;margin-top:0.25rem}
+.price-body{padding:1.5rem 2rem 2rem}
+.price-lbl{font-size:0.6rem;font-weight:700;letter-spacing:0.12em;text-transform:uppercase;color:var(--text3);display:block;margin-bottom:0.65rem;margin-top:1rem}
+.price-lbl:first-child{margin-top:0}
+.price-items{list-style:none;display:flex;flex-direction:column;gap:0.45rem;margin-bottom:0.25rem}
+.price-items li{display:flex;align-items:flex-start;gap:0.6rem;font-size:0.8rem;color:var(--text);line-height:1.5}
+.p-check{width:15px;height:15px;border-radius:50%;display:flex;align-items:center;justify-content:center;flex-shrink:0;margin-top:0.18rem;font-size:0.5rem;font-weight:700}
+.price-card.project .p-check{background:var(--ink-pale);border:1px solid var(--ink-border);color:var(--ink)}
+.price-card.retainer .p-check{background:var(--green-pale);border:1px solid var(--green-border);color:var(--green)}
+.price-scope{background:var(--warm);border:1px solid var(--border);border-radius:var(--r-sm);padding:0.9rem 1rem;margin:1.25rem 0}
+.price-scope p{font-size:0.74rem;color:var(--text2);line-height:1.65;font-weight:300}
+.price-scope strong{color:var(--text);font-weight:500}
+.price-cta{margin-top:1.25rem}
+.price-cta-note{font-size:0.7rem;color:var(--text3);text-align:center;margin-top:0.6rem}
+.pricing-bridge{background:var(--dark);border-radius:var(--r);padding:1.75rem 2rem;margin-top:1.5rem;display:flex;align-items:center;gap:1.5rem;flex-wrap:wrap}
+.pb-icon{font-size:1.35rem;flex-shrink:0}
+.pb-text strong{display:block;font-size:0.88rem;color:#fff;font-weight:500;margin-bottom:0.3rem}
+.pb-text p{font-size:0.79rem;color:rgba(255,255,255,0.38);font-weight:300;line-height:1.65}
+
+/* ── PROCESS ── */
+.process-section{background:var(--warm);padding:6rem 0}
+.process-split{display:grid;grid-template-columns:1fr 1fr;gap:5rem;align-items:start;margin-top:3rem}
+.process-steps{display:flex;flex-direction:column}
+.proc-row{display:flex;gap:1.25rem;align-items:flex-start;padding-bottom:2.25rem;position:relative}
+.proc-row:not(:last-child)::after{content:'';position:absolute;left:20px;top:44px;bottom:0;width:1px;background:var(--border)}
+.proc-circle{width:42px;height:42px;border-radius:50%;background:var(--cream);border:1px solid var(--border);display:flex;align-items:center;justify-content:center;font-family:var(--serif);font-size:1.1rem;font-weight:600;color:var(--ink);flex-shrink:0;transition:all 0.2s;position:relative;z-index:1}
+.proc-row:hover .proc-circle{background:var(--ink);color:#fff;border-color:var(--ink)}
+.proc-body{padding-top:0.5rem}
+.proc-type{display:inline-block;font-size:0.59rem;font-weight:600;letter-spacing:0.09em;text-transform:uppercase;padding:0.13rem 0.5rem;border-radius:100px;margin-bottom:0.35rem}
+.proc-type.project{background:var(--ink-pale);color:var(--ink);border:1px solid var(--ink-border)}
+.proc-type.retainer{background:var(--green-pale);color:var(--green);border:1px solid var(--green-border)}
+.proc-body h3{font-family:var(--sans);font-size:0.88rem;font-weight:500;color:var(--dark);margin-bottom:0.35rem}
+.proc-body p{font-size:0.79rem;color:var(--text2);line-height:1.72;font-weight:300}
+.process-right{background:var(--dark);border-radius:var(--r);padding:2rem;position:sticky;top:80px}
+.process-right-lbl{font-size:0.6rem;font-weight:600;letter-spacing:0.14em;text-transform:uppercase;color:rgba(255,255,255,0.22);margin-bottom:0.5rem;display:block}
+.process-right h3{color:#fff;font-size:1.15rem;margin-bottom:1.5rem;line-height:1.35}
+.p-stat{padding:1rem 0;border-bottom:1px solid rgba(255,255,255,0.05)}
+.p-stat:last-of-type{border-bottom:none;margin-bottom:0.75rem}
+.p-stat-num{font-family:var(--serif);font-size:2rem;font-weight:600;color:var(--ink2);line-height:1;margin-bottom:0.25rem}
+.p-stat-strong{font-size:0.79rem;font-weight:500;color:rgba(255,255,255,0.6);margin-bottom:0.15rem}
+.p-stat-desc{font-size:0.72rem;color:rgba(255,255,255,0.28);line-height:1.6;font-weight:300}
+
+/* ── FIT ── */
+.filter-section{background:var(--cream);padding:5rem 0}
+.filter-grid{display:grid;grid-template-columns:1fr 1fr;gap:1.5rem;margin-top:2.5rem}
+.filter-card{border-radius:var(--r);padding:1.85rem}
+.filter-card.yes{background:#fff;border:1px solid var(--border)}
+.filter-card.no{background:rgba(58,48,40,0.03);border:1px dashed rgba(58,48,40,0.12)}
+.filter-lbl{font-size:0.62rem;font-weight:700;letter-spacing:0.12em;text-transform:uppercase;margin-bottom:1.15rem;display:block}
+.filter-card.yes .filter-lbl{color:var(--green)}
+.filter-card.no .filter-lbl{color:var(--text3)}
+.filter-list{list-style:none;display:flex;flex-direction:column;gap:0.65rem}
+.filter-list li{font-size:0.82rem;line-height:1.55;display:flex;align-items:flex-start;gap:0.65rem}
+.filter-card.yes .filter-list li{color:var(--text)}
+.filter-card.no .filter-list li{color:var(--text2)}
+
+/* ── TESTIMONIALS ── */
+.testi-section{background:var(--warm);padding:6rem 0}
+.testi-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:1.15rem;margin-top:3rem}
+.testi-card{background:#fff;border:1px solid var(--border);border-radius:var(--r);padding:1.85rem;display:flex;flex-direction:column}
+.stars{color:var(--ink);font-size:0.8rem;letter-spacing:0.08em;margin-bottom:1rem}
+.testi-q{font-family:var(--serif);font-size:1rem;font-weight:400;color:var(--dark);line-height:1.65;font-style:italic;flex:1}
+.testi-div{width:28px;height:1px;background:var(--border);margin:1.1rem 0}
+.testi-name{font-size:0.8rem;font-weight:500;color:var(--text)}
+.testi-co{font-size:0.7rem;color:var(--text3)}
+
+/* ── HOME CTA ── */
+.home-cta-section{background:var(--dark);padding:6rem 0}
+.home-cta-inner{max-width:680px;margin:0 auto;text-align:center}
+.home-cta-inner .eyebrow{color:rgba(255,255,255,0.28)}
+.home-cta-inner h2{color:#fff;margin-bottom:0.85rem}
+.home-cta-inner h2 em{color:var(--ink2)}
+.home-cta-inner p{color:rgba(255,255,255,0.38);font-size:0.88rem;font-weight:300;max-width:420px;margin:0 auto 2rem;line-height:1.9}
+.cta-btns{display:flex;gap:0.75rem;justify-content:center;flex-wrap:wrap}
+.final-creds{display:flex;gap:1.5rem;justify-content:center;flex-wrap:wrap;margin-top:2rem;padding-top:2rem;border-top:1px solid rgba(255,255,255,0.06)}
+.cred-item{font-size:0.7rem;color:rgba(255,255,255,0.22);display:flex;align-items:center;gap:0.4rem}
+.cred-dot{width:3px;height:3px;border-radius:50%;background:var(--ink);opacity:0.5}
+
+/* ── ABOUT ── */
+.about-hero{padding:5rem 0 4rem;background:var(--warm)}
+.about-hero-inner{display:grid;grid-template-columns:1fr 380px;gap:5rem;align-items:start;max-width:1100px;margin:0 auto;padding:0 2.5rem}
+.about-intro-text p{font-size:0.95rem;color:var(--text2);font-weight:300;line-height:1.9;margin-bottom:1rem}
+.about-intro-text p strong{color:var(--text);font-weight:500}
+.about-intro-text p em{color:var(--ink);font-style:italic}
+.about-intro-text h1{margin-bottom:1.5rem}
+.photo-card{background:var(--dark2);border-radius:var(--r);overflow:hidden;border:1px solid rgba(255,255,255,0.06);box-shadow:0 20px 50px rgba(30,26,21,0.14)}
+.photo-card img{width:100%;height:auto;display:block;object-fit:cover}
+.photo-meta{padding:1rem 1.3rem;border-top:1px solid rgba(255,255,255,0.06)}
+.photo-meta p{font-size:0.72rem;color:rgba(255,255,255,0.3)}
+
+/* ── VV CALLOUT ── */
+.vv-callout{background:var(--dark2);border:1px solid rgba(138,100,69,0.28);border-radius:var(--r);padding:1.5rem 1.75rem;margin-top:1.5rem;display:flex;align-items:flex-start;gap:1.1rem}
+.vv-callout-icon{font-size:1.25rem;flex-shrink:0;margin-top:0.1rem}
+.vv-callout-body strong{display:block;font-size:0.88rem;color:#fff;font-weight:500;margin-bottom:0.35rem}
+.vv-callout-body p{font-size:0.78rem;color:rgba(255,255,255,0.4);line-height:1.7;font-weight:300;margin:0}
+
+/* ── PERSONALITY ── */
+.personality-section{padding:5rem 0;background:var(--cream)}
+.personality-grid{display:grid;grid-template-columns:1fr 1fr;gap:4rem;margin-top:2.5rem;align-items:start}
+.personality-text p{font-size:0.92rem;color:var(--text2);line-height:1.9;font-weight:300;margin-bottom:1rem}
+.personality-text p strong{color:var(--text);font-weight:500}
+.personality-text p em{color:var(--ink);font-style:italic}
+.trait-list{display:flex;flex-direction:column;gap:0.85rem}
+.trait-item{display:flex;gap:1rem;align-items:flex-start;background:#fff;border:1px solid var(--border);border-radius:var(--r);padding:1.1rem 1.25rem;transition:border-color 0.2s,transform 0.2s}
+.trait-item:hover{border-color:var(--ink-border);transform:translateX(4px)}
+.trait-num{font-family:var(--serif);font-size:1.5rem;font-weight:600;color:rgba(138,100,69,0.15);line-height:1;flex-shrink:0;width:2.2rem;padding-top:0.1rem}
+.trait-text h4{font-size:0.85rem;font-weight:500;color:var(--text);margin-bottom:0.2rem}
+.trait-text p{font-size:0.76rem;color:var(--text2);line-height:1.65;font-weight:300;margin-bottom:0}
+.photo-row{display:grid;grid-template-columns:repeat(3,1fr);gap:1rem;margin-top:1.5rem}
+.photo-sm{border-radius:var(--r);overflow:hidden;aspect-ratio:1;border:1px solid var(--border)}
+.photo-sm img{width:100%;height:100%;object-fit:cover;display:block;transition:transform 0.4s ease}
+.photo-sm:hover img{transform:scale(1.04)}
+
+/* ── TIMELINE ── */
+.timeline-section{padding:5rem 0;background:var(--warm)}
+.tl-list{position:relative;margin-top:2.5rem;display:flex;flex-direction:column;gap:0}
+.tl-list::before{content:'';position:absolute;left:160px;top:8px;bottom:0;width:1px;background:rgba(58,48,40,0.15)}
+.tl-row{display:grid;grid-template-columns:160px 1fr;gap:0 2.5rem;padding-bottom:2.8rem;position:relative}
+.tl-row:last-child{padding-bottom:0}
+.tl-row::before{content:'';position:absolute;left:156px;top:7px;width:9px;height:9px;border-radius:50%;background:var(--warm);border:2px solid var(--ink);z-index:1}
+.tl-date{padding-right:1.5rem;text-align:right;padding-top:2px}
+.tl-date strong{display:block;font-size:0.78rem;font-weight:500;color:var(--text);line-height:1.4;margin-bottom:0.15rem}
+.tl-date span{font-size:0.68rem;color:var(--text3)}
+.tl-body{padding-left:1.5rem}
+.tl-co{font-family:var(--serif);font-size:1.1rem;font-weight:600;color:var(--dark);margin-bottom:0.15rem}
+.tl-role{font-size:0.7rem;color:var(--ink);text-transform:uppercase;letter-spacing:0.1em;font-weight:500;margin-bottom:0.7rem}
+.tl-desc ul{margin-top:0.4rem;padding-left:1.25rem;display:flex;flex-direction:column;gap:0.45rem}
+.tl-desc ul li{font-size:0.82rem;color:var(--text2);line-height:1.7;font-weight:300}
+.tl-desc ul li strong{color:var(--text);font-weight:500}
+.tl-pills{display:flex;flex-wrap:wrap;gap:0.35rem;margin-top:0.85rem}
+.pill{background:var(--ink-pale);border:1px solid var(--ink-border);color:var(--ink);font-size:0.67rem;font-weight:500;padding:0.22rem 0.65rem;border-radius:100px}
+
+/* ── EDU / CERTS ── */
+.edu-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:1rem;margin-top:2rem}
+.edu-card{background:#fff;border:1px solid var(--border);border-radius:var(--r);padding:1.5rem;transition:border-color 0.2s,transform 0.2s}
+.edu-card:hover{border-color:var(--ink-border);transform:translateY(-2px)}
+.edu-yr{font-size:0.63rem;color:var(--text3);text-transform:uppercase;letter-spacing:0.08em;margin-bottom:0.35rem}
+.edu-deg{font-family:var(--serif);font-size:0.98rem;font-weight:600;color:var(--dark);line-height:1.3;margin-bottom:0.2rem}
+.edu-school{font-size:0.74rem;color:var(--ink)}
+.certs-grid{display:grid;grid-template-columns:repeat(5,1fr);gap:0.85rem;margin-top:1.5rem}
+.cert-card{background:#fff;border:1px solid var(--border);border-radius:var(--r);padding:1.1rem 0.85rem;text-align:center;transition:all 0.2s;cursor:pointer;display:flex;flex-direction:column;align-items:center;gap:0.25rem}
+.cert-card:hover{border-color:var(--ink-border);transform:translateY(-2px)}
+.cert-ico{font-size:1.5rem;margin-bottom:0.25rem;display:block}
+.cert-name{font-size:0.67rem;font-weight:500;color:var(--text);line-height:1.35;margin-bottom:0.15rem}
+.cert-by{font-size:0.58rem;color:var(--text3);margin-bottom:0.35rem}
+.cert-link{font-size:0.62rem;color:var(--ink);text-decoration:none;border-bottom:1px solid var(--ink-border);padding-bottom:1px;transition:border-color 0.2s}
+.cert-link:hover{border-color:var(--ink)}
+
+/* ── SERVICES ── */
+.svc-hero{padding:5rem 0 4rem;background:var(--warm)}
+.svc-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:1.15rem;margin-top:3rem}
+.svc-card{background:#fff;border:1px solid var(--border);border-radius:var(--r);padding:1.85rem;transition:all 0.25s;position:relative;overflow:hidden}
+.svc-card::after{content:'';position:absolute;bottom:0;left:0;right:0;height:2px;background:var(--ink);transform:scaleX(0);transform-origin:left;transition:transform 0.3s}
+.svc-card:hover{border-color:var(--ink-border);transform:translateY(-4px);box-shadow:0 12px 36px rgba(58,48,40,0.07)}
+.svc-card:hover::after{transform:scaleX(1)}
+.svc-ico{width:44px;height:44px;border-radius:11px;background:var(--ink-pale);border:1px solid var(--ink-border);display:flex;align-items:center;justify-content:center;font-size:1.15rem;margin-bottom:1.15rem}
+.svc-card h3{font-size:1.05rem;margin-bottom:0.45rem}
+.svc-tag{font-size:0.7rem;font-weight:500;color:var(--ink);background:var(--ink-pale);padding:0.22rem 0.65rem;border-radius:100px;display:inline-block;margin-bottom:0.8rem}
+.svc-card p{font-size:0.79rem;color:var(--text2);line-height:1.65;font-weight:300;margin-bottom:0.85rem}
+.svc-list{list-style:none;display:flex;flex-direction:column;gap:0.35rem}
+.svc-list li{font-size:0.73rem;color:var(--text2);padding-left:0.95rem;position:relative;line-height:1.5}
+.svc-list li::before{content:'·';position:absolute;left:0;color:var(--ink);font-size:1rem;line-height:1.2}
+.tools-grid{display:grid;grid-template-columns:repeat(5,1fr);gap:0.85rem;margin-top:2rem}
+.tool-card{background:#fff;border:1px solid var(--border);border-radius:var(--r);padding:1.2rem 0.85rem;text-align:center;transition:all 0.2s}
+.tool-card:hover{border-color:var(--ink-border);transform:translateY(-2px)}
+.tool-ico{font-size:1.7rem;margin-bottom:0.45rem;display:block}
+.tool-name{font-size:0.7rem;font-weight:500;color:var(--text);margin-bottom:0.12rem}
+.tool-cat{font-size:0.58rem;color:var(--text3)}
+
+/* ── WORK SAMPLES ── */
+.ws-hero{padding:5rem 0 4rem;background:var(--warm)}
+.work-list{display:flex;flex-direction:column;gap:3rem;margin-top:3rem}
+.work-card{background:#fff;border:1px solid var(--border);border-radius:18px;overflow:hidden}
+.work-card-header{padding:2rem 2.25rem 1.75rem;border-bottom:1px solid var(--border)}
+.we-tag{font-size:0.62rem;font-weight:500;text-transform:uppercase;letter-spacing:0.1em;padding:0.22rem 0.6rem;border-radius:100px;margin-bottom:0.65rem;display:inline-block}
+.tag-a{background:var(--ink-pale);color:var(--ink);border:1px solid var(--ink-border)}
+.tag-b{background:rgba(196,149,90,0.1);color:#9a6f35;border:1px solid rgba(196,149,90,0.25)}
+.tag-c{background:rgba(80,140,100,0.09);color:#3d7a55;border:1px solid rgba(80,140,100,0.2)}
+.tag-d{background:rgba(80,100,170,0.09);color:#4a5fa0;border:1px solid rgba(80,100,170,0.2)}
+.work-card-header h3{font-size:1.25rem;line-height:1.3;font-family:var(--serif);font-weight:500;color:var(--dark);margin-bottom:0}
+.we-outcome-pills{display:flex;flex-wrap:wrap;gap:0.4rem;margin-top:0.65rem}
+.we-outcome-pill{font-size:0.68rem;font-weight:600;padding:0.28rem 0.7rem;border-radius:100px;background:var(--dark);color:rgba(255,255,255,0.8)}
+.work-card-body{padding:2rem 2.25rem}
+.we-cols{display:grid;grid-template-columns:1fr 1fr;gap:2.5rem}
+.we-lbl{font-size:0.6rem;font-weight:700;letter-spacing:0.12em;text-transform:uppercase;color:var(--text3);margin-bottom:0.55rem;display:block}
+.we-text{font-size:0.82rem;color:var(--text2);line-height:1.78;font-weight:300}
+.we-steps{list-style:none;display:flex;flex-direction:column;gap:0.5rem;margin-top:0.65rem}
+.we-steps li{font-size:0.8rem;color:var(--text2);padding-left:1.1rem;position:relative;line-height:1.55;font-weight:300}
+.we-steps li::before{content:'';position:absolute;left:0;top:0.52rem;width:5px;height:5px;border-radius:50%;background:var(--ink)}
+.we-chips{display:flex;flex-wrap:wrap;gap:0.3rem;margin-top:0.85rem}
+.we-chip{font-size:0.64rem;color:var(--text3);background:var(--warm);border:1px solid var(--border);border-radius:100px;padding:0.15rem 0.5rem}
+.we-result-box{background:var(--ink-pale);border:1px solid var(--ink-border);border-radius:var(--r-sm);padding:1rem 1.1rem;margin-top:0.85rem}
+.we-result-lbl{font-size:0.58rem;font-weight:700;letter-spacing:0.1em;text-transform:uppercase;color:var(--ink);margin-bottom:0.5rem}
+.we-pills{display:flex;flex-wrap:wrap;gap:0.35rem}
+.we-pill{font-size:0.69rem;font-weight:500;color:var(--ink);background:#fff;border:1px solid var(--ink-border);padding:0.2rem 0.6rem;border-radius:100px}
+.we-files{display:flex;flex-wrap:wrap;gap:0.65rem;margin-top:1.25rem}
+.we-file-link{display:inline-flex;align-items:center;gap:0.5rem;font-size:0.75rem;font-weight:500;color:var(--ink);background:var(--ink-pale);border:1px solid var(--ink-border);border-radius:100px;padding:0.4rem 0.9rem;text-decoration:none;transition:background 0.2s}
+.we-file-link:hover{background:var(--warm2)}
+.work-card-images{border-top:1px solid var(--border);padding:2rem 2.25rem}
+.we-images-label{font-size:0.6rem;font-weight:700;letter-spacing:0.12em;text-transform:uppercase;color:var(--text3);margin-bottom:1.25rem;display:block}
+.ba-grid{display:grid;grid-template-columns:1fr 1fr;gap:1.25rem}
+.ba-item{border-radius:12px;overflow:hidden;border:1px solid var(--border)}
+.ba-label{font-size:0.65rem;font-weight:600;letter-spacing:0.08em;text-transform:uppercase;padding:0.55rem 0.85rem;display:flex;align-items:center;gap:0.4rem}
+.ba-label.before{background:rgba(180,60,60,0.07);color:#b43c3c;border-bottom:1px solid rgba(180,60,60,0.12)}
+.ba-label.after{background:var(--green-pale);color:var(--green);border-bottom:1px solid var(--green-border)}
+.ba-item img{width:100%;height:300px;object-fit:cover;display:block;cursor:zoom-in;transition:opacity 0.2s}
+.ba-item img:hover{opacity:0.9}
+.img-grid{display:grid;gap:1.25rem}
+.img-grid.cols-1{grid-template-columns:1fr}
+.img-grid.cols-2{grid-template-columns:1fr 1fr}
+.img-item{border-radius:12px;overflow:hidden;border:1px solid var(--border);background:var(--warm)}
+.img-item img{width:100%;height:320px;object-fit:cover;display:block;cursor:zoom-in;transition:opacity 0.2s}
+.img-item img:hover{opacity:0.9}
+.img-caption{font-size:0.67rem;color:var(--text3);padding:0.55rem 0.85rem;background:var(--warm);border-top:1px solid var(--border)}
+.img-placeholder{border-radius:12px;border:2px dashed var(--border);background:var(--warm);min-height:240px;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:0.65rem;padding:2rem}
+.img-placeholder span{font-size:2rem}
+.img-placeholder p{font-size:0.75rem;color:var(--text3);text-align:center;line-height:1.55;max-width:300px}
+.img-placeholder code{font-size:0.62rem;background:var(--warm2);padding:0.15rem 0.4rem;border-radius:4px;color:var(--text2)}
+
+/* ── CERT DARK ── */
+.cert-dark-wrap{background:var(--dark);border-radius:18px;padding:2.5rem;margin-top:3rem}
+.cert-dark-wrap .eyebrow{color:rgba(255,255,255,0.28);margin-bottom:0.65rem}
+.cert-dark-wrap h3{color:#fff;font-family:var(--serif);font-size:1.4rem;font-weight:500;margin-bottom:0.5rem}
+.cert-dark-wrap p{font-size:0.82rem;color:rgba(255,255,255,0.35);font-weight:300;margin-bottom:2rem;max-width:480px}
+.cert-dark-grid{display:grid;grid-template-columns:repeat(5,1fr);gap:0.75rem}
+.cert-dark-item{background:rgba(255,255,255,0.04);border:1px solid rgba(255,255,255,0.07);border-radius:10px;padding:1rem 0.85rem;text-align:center;transition:border-color 0.2s}
+.cert-dark-item:hover{border-color:rgba(138,100,69,0.4)}
+.cert-dark-ico{font-size:1.35rem;margin-bottom:0.5rem;display:block}
+.cert-dark-name{font-size:0.65rem;font-weight:500;color:rgba(255,255,255,0.6);line-height:1.35;margin-bottom:0.2rem}
+.cert-dark-by{font-size:0.56rem;color:rgba(255,255,255,0.25)}
+
+/* ── CONTACT ── */
+.contact-hero{padding:5rem 0 4rem;background:var(--warm)}
+.contact-grid{display:grid;grid-template-columns:1fr 1fr;gap:4rem;margin-top:3rem}
+.c-method{display:flex;align-items:center;gap:1rem;background:#fff;border:1px solid var(--border);border-radius:var(--r);padding:1.1rem 1.3rem;text-decoration:none;transition:border-color 0.2s;margin-bottom:0.85rem}
+.c-method:hover{border-color:var(--ink-border)}
+.c-ico{width:38px;height:38px;border-radius:9px;background:var(--ink-pale);border:1px solid var(--ink-border);display:flex;align-items:center;justify-content:center;font-size:1rem;flex-shrink:0}
+.c-lbl{font-size:0.63rem;color:var(--text3);text-transform:uppercase;letter-spacing:0.08em}
+.c-val{font-size:0.82rem;color:var(--text);font-weight:500;margin-top:0.06rem}
+.book-card{background:#fff;border:2px solid var(--ink-border);border-radius:var(--r);padding:2.25rem}
+.book-card h3{margin-bottom:0.45rem}
+.book-card>p{font-size:0.82rem;color:var(--text2);margin-bottom:1.75rem;font-weight:300;line-height:1.7}
+.b-step{display:flex;gap:0.85rem;align-items:flex-start;margin-bottom:0.85rem}
+.b-num{width:22px;height:22px;border-radius:50%;background:var(--ink);color:#fff;font-size:0.64rem;font-weight:700;display:flex;align-items:center;justify-content:center;flex-shrink:0;margin-top:0.18rem}
+.b-step p{font-size:0.78rem;color:var(--text2);font-weight:300;margin:0;line-height:1.55}
+.good-to-know{background:var(--warm);border:1px solid var(--border);border-radius:var(--r);padding:1.25rem;margin-top:0.85rem}
+.gtn-title{font-size:0.62rem;color:var(--text3);text-transform:uppercase;letter-spacing:0.08em;margin-bottom:0.65rem}
+.gtn-items{display:flex;flex-direction:column;gap:0.38rem}
+.gtn-items div{font-size:0.77rem;color:var(--text2);font-weight:300}
+
+/* ── LIGHTBOX ── */
+.lightbox{display:none;position:fixed;inset:0;background:rgba(30,26,21,0.93);z-index:500;align-items:center;justify-content:center;padding:2rem}
+.lightbox.open{display:flex}
+.lightbox img{max-width:92vw;max-height:90vh;border-radius:var(--r);box-shadow:0 30px 80px rgba(0,0,0,0.5);object-fit:contain}
+.lightbox-close{position:absolute;top:1.5rem;right:1.5rem;width:44px;height:44px;border-radius:50%;background:rgba(255,255,255,0.12);border:1px solid rgba(255,255,255,0.18);color:#fff;font-size:1.2rem;display:flex;align-items:center;justify-content:center;cursor:pointer;transition:background 0.2s}
+.lightbox-close:hover{background:rgba(255,255,255,0.22)}
+
+/* ── FOOTER ── */
+footer{border-top:1px solid var(--border);padding:1.75rem 2.5rem;display:flex;justify-content:space-between;align-items:center}
+footer p{font-size:0.7rem;color:var(--text3)}
+.footer-links{display:flex;gap:1.5rem}
+.footer-links a{font-size:0.7rem;color:var(--text3);text-decoration:none;transition:color 0.2s}
+.footer-links a:hover{color:var(--ink)}
+
+/* ── RESPONSIVE ── */
+@media(max-width:900px){
+  .hero-wrap{padding:3.5rem 1.5rem 3rem}
+  .hero-bottom{grid-template-columns:1fr;gap:2rem}
+  .what-grid,.pricing-grid,.process-split,.filter-grid,.contact-grid,.personality-grid{grid-template-columns:1fr}
+  .process-right{position:static}
+  .about-hero-inner{grid-template-columns:1fr;gap:2.5rem}
+  .svc-grid,.testi-grid{grid-template-columns:1fr 1fr}
+  .we-cols,.ba-grid,.img-grid.cols-2{grid-template-columns:1fr}
+  .tools-grid,.cert-dark-grid{grid-template-columns:repeat(3,1fr)}
+  .certs-grid{grid-template-columns:repeat(3,1fr)}
+  .edu-grid{grid-template-columns:1fr}
+  .tl-list::before{left:0}
+  .tl-row{grid-template-columns:1fr;padding-left:1.5rem}
+  .tl-row::before{left:-4px}
+  .tl-date{text-align:left;padding-right:0;margin-bottom:0.35rem}
+  .tl-body{padding-left:0}
+  .problem-grid{grid-template-columns:1fr}
+  .nav-links,.nav-spot,.nav-cta{display:none}
+  .hamburger{display:flex!important}
+  .photo-card{max-width:340px;margin:0 auto}
+  .signal-inner{gap:1.25rem}
+  .what-bridge,.pricing-bridge{flex-direction:column}
+  .ba-item img,.img-item img{height:200px}
+  .work-card-body{padding:1.5rem 1.25rem}
+  .work-card-header{padding:1.5rem 1.25rem}
+  .work-card-images{padding:1.5rem 1.25rem}
+}
+@media(max-width:580px){
+  .svc-grid,.testi-grid,.tools-grid,.cert-dark-grid{grid-template-columns:1fr}
+  .certs-grid{grid-template-columns:repeat(2,1fr)}
+  .wrap{padding:0 1.25rem}
+  nav{padding:0 1.25rem}
+  .mob-menu{padding:1.5rem 1.25rem}
+  .hero-wrap{padding:3rem 1.25rem 2.5rem}
+  .home-cta-section{padding:4rem 0}
+}
+*,*::before,*::after{-webkit-tap-highlight-color:transparent}
+</style>
+</head>
+<body>
+
+<div class="lightbox" id="lightbox" onclick="closeLightbox()">
+  <button class="lightbox-close" onclick="event.stopPropagation();closeLightbox()">✕</button>
+  <img id="lightbox-img" src="" alt="" onclick="event.stopPropagation()">
+</div>
+
+<nav id="nav">
+  <a href="javascript:void(0)" onclick="return show('home')" class="logo">Monicah<em>.</em></a>
+  <ul class="nav-links">
+    <li><a href="javascript:void(0)" onclick="return show('home')" data-page="home">Home</a></li>
+    <li><a href="javascript:void(0)" onclick="return show('about')" data-page="about">About</a></li>
+    <li><a href="javascript:void(0)" onclick="return show('services')" data-page="services">Services</a></li>
+    <li><a href="javascript:void(0)" onclick="return show('work')" data-page="work">Work</a></li>
+    <li><a href="javascript:void(0)" onclick="return show('contact')" data-page="contact">Contact</a></li>
+    <li><span class="nav-spot"><span class="nav-spot-dot"></span>2 founder spots left</span></li>
+  </ul>
+  <a href="https://calendly.com/monicahmburu/one-on-one" target="_blank" class="nav-cta">Book a call</a>
+  <button class="hamburger" id="ham" aria-label="Menu"><span></span><span></span><span></span></button>
+</nav>
+
+<div class="mob-menu" id="mob">
+  <a href="javascript:void(0)" data-page="home" onclick="return show('home')">Home</a>
+  <a href="javascript:void(0)" data-page="about" onclick="return show('about')">About</a>
+  <a href="javascript:void(0)" data-page="services" onclick="return show('services')">Services</a>
+  <a href="javascript:void(0)" data-page="work" onclick="return show('work')">Work</a>
+  <a href="javascript:void(0)" data-page="contact" onclick="return show('contact')">Contact</a>
+  <a href="https://calendly.com/monicahmburu/one-on-one" target="_blank" class="mob-cta">Book a free call</a>
+</div>
+
+<!-- ═══════════════ HOME ═══════════════ -->
+<div id="page-home" class="page active">
+  <div class="hero-wrap">
+    <div class="hero-heading">
+      <div style="display:flex;justify-content:center;margin-bottom:1.75rem">
+        <div class="hero-badge"><span class="hero-badge-dot"></span>Open for 2 more clients</div>
+      </div>
+      <h1 style="animation:fadeUp 0.7s 0.1s ease both;text-align:center">Revenue is growing.<br>Operations <em>aren't keeping up.</em></h1>
+    </div>
+    <div class="hero-bottom">
+      <div class="hero-left">
+        <div class="hero-for"><span style="flex-shrink:0">→</span><div><strong>For founder-led remote teams</strong>Small teams with messy books, broken workflows, and tools that don't talk to each other.</div></div>
+        <p class="hero-desc">I clean books. I build workflows. I set up dashboards so you can see what's actually happening. Work with me on a one-time project or ongoing monthly support.</p>
+        <div class="hero-actions">
+          <a href="javascript:void(0)" onclick="return show('work')" class="btn">See what I've done</a>
+          <a href="https://calendly.com/monicahmburu/one-on-one" target="_blank" class="btn-ghost">Free 30-minute call</a>
+        </div>
+        <div class="hero-trust">
+          <span class="trust-item"><span class="trust-dot"></span>$10/hour · founder rate</span>
+          <span class="trust-item"><span class="trust-dot"></span>MSc Financial Engineering</span>
+          <span class="trust-item"><span class="trust-dot"></span>Virtually Versed trained</span>
+          <span class="trust-item"><span class="trust-dot"></span>Remote worldwide</span>
+        </div>
+        <div class="hero-proof">
+          <div><div class="pnum">20 hrs</div><div class="plbl">freed per week<span class="plbl-attr">reporting automated</span></div></div>
+          <div><div class="pnum">$500K+</div><div class="plbl">investor interest<span class="plbl-attr">clean financials</span></div></div>
+          <div><div class="pnum">10+</div><div class="plbl">businesses<span class="plbl-attr">investor-ready financials</span></div></div>
+        </div>
+        <div class="vv-banner">
+          <div class="vv-badge">Virtually Versed</div>
+          <div class="vv-text"><strong>Complete training June 15–29.</strong> Operations training for remote-first operations & executive support.</div>
+        </div>
+      </div>
+      <div class="hero-video-wrap">
+        <div class="video-outer"><div class="video-responsive"><iframe src="https://www.youtube.com/embed/9eVNpp_EpNI?si=xe1x9C0uBe-Jghmp" title="Monicah Mburu — Introduction" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe></div></div>
+        <p class="hero-video-caption">Quick intro to the work.</p>
+      </div>
+    </div>
+  </div>
+
+  <div class="signal-bar"><div class="signal-inner">
+    <span class="sig-item"><span class="sig-dot"></span>Operations + finance</span>
+    <span class="sig-item"><span class="sig-dot"></span>$10/hour</span>
+    <span class="sig-item"><span class="sig-dot"></span>Projects or retainers</span>
+    <span class="sig-item"><span class="sig-dot"></span>MSc Financial Engineering</span>
+    <span class="sig-item"><span class="sig-dot"></span>Virtually Versed trained</span>
+  </div></div>
+
+  <div class="what-section"><div class="wrap">
+    <span class="eyebrow reveal">Two engagement types</span>
+    <h2 class="reveal">Projects build it.<br><em>Retainers maintain it.</em></h2>
+    <p class="sub reveal">Different scope, same quality.</p>
+    <div class="what-grid reveal">
+      <div class="what-card project">
+        <span class="what-card-label">Project</span>
+        <h3>Build your infrastructure</h3>
+        <p>One-time. Scoped. You get systems that run on their own.</p>
+        <ul class="what-list"><li><span>→</span><span>Books reconciled and current</span></li><li><span>→</span><span>Workflows designed and automated</span></li><li><span>→</span><span>Dashboards built and connected</span></li><li><span>→</span><span>SOPs written so nothing breaks</span></li><li><span>→</span><span>Tools integrated end-to-end</span></li></ul>
+      </div>
+      <div class="what-card retainer">
+        <span class="what-card-label">Retainer</span>
+        <h3>Keep it <em>running</em></h3>
+        <p>Monthly. Ongoing. Books accurate, reports ready, processes hold.</p>
+        <ul class="what-list"><li><span>→</span><span>Monthly reconciliation</span></li><li><span>→</span><span>P&amp;L, cash flow, balance sheet</span></li><li><span>→</span><span>Dashboard updates</span></li><li><span>→</span><span>Process oversight</span></li><li><span>→</span><span>SOP updates as you grow</span></li></ul>
+      </div>
+    </div>
+    <div class="what-bridge reveal"><span class="bridge-arrow">⟶</span><div class="bridge-text"><p><strong>Most common path:</strong> Project builds it. Retainer maintains it.</p></div></div>
+  </div></div>
+
+  <div class="problem-section"><div class="wrap" style="text-align:center">
+    <span class="eyebrow reveal">What breaks</span>
+    <h2 class="reveal">When revenue outpaces <em>infrastructure.</em></h2>
+    <p class="problem-intro reveal">These happen because you scaled fast and systems didn't keep up.</p>
+    <div class="problem-grid reveal">
+      <div class="prob-item"><div class="prob-n">01</div><h3>Financial blind spots</h3><p>Revenue is visible. Profit isn't. Cash position is a guess. Decisions get made on incomplete data.</p></div>
+      <div class="prob-item"><div class="prob-n">02</div><h3>Reports are manual work</h3><p>Hours spent pulling data from five places to create the same report every week. Nothing has changed except your time.</p></div>
+      <div class="prob-item"><div class="prob-n">03</div><h3>Founder becomes the bottleneck</h3><p>Everything routes through you because nothing is documented. Growth makes this worse, not better.</p></div>
+      <div class="prob-item"><div class="prob-n">04</div><h3>Tools exist but systems don't</h3><p>Notion, Zapier, QuickBooks, Google Workspace all in use. None of them talk to each other.</p></div>
+    </div>
+  </div></div>
+
+  <div class="pricing-section"><div class="wrap">
+    <span class="eyebrow reveal">Pricing</span>
+    <h2 class="reveal">One rate. Clear scope.<br><em>No surprises.</em></h2>
+    <p class="sub reveal">$10/hour for everything. Projects are quoted upfront. Retainers are estimated monthly hours. You know the cost before work starts.</p>
+    <div class="pricing-launch-banner reveal">
+      <div class="launch-icon">🔒</div>
+      <div class="launch-text">
+        <strong>Founder launch rate — $10/hour <span>2 spots left</span></strong>
+        <p>This rate closes after 2 more clients complete a full engagement. If you're reading this, it's still active.</p>
+      </div>
+    </div>
+    <div class="pricing-grid">
+      <div class="price-card project reveal">
+        <div class="price-card-header"><div class="price-badge project">⬡ Project</div><h3>Build infrastructure</h3><p class="price-card-sub">Books cleaned, workflows built, dashboards connected, SOPs documented.</p></div>
+        <div class="price-amount"><div style="display:flex;align-items:baseline;gap:0.35rem"><span class="price-num">$10</span><span class="price-per">/ hour</span></div><span class="price-note">Scope agreed before work starts</span></div>
+        <div class="price-body"><span class="price-lbl">Includes</span><ul class="price-items"><li><div class="p-check">✓</div><span>Books reconciled</span></li><li><div class="p-check">✓</div><span>Financial dashboard (live data)</span></li><li><div class="p-check">✓</div><span>Core workflows automated</span></li><li><div class="p-check">✓</div><span>SOPs written for each process</span></li><li><div class="p-check">✓</div><span>Tools integrated</span></li></ul><div class="price-scope"><p><strong>What it means:</strong> We agree on what gets built at the start. Nothing moves unless we discuss it first.</p></div><div class="price-cta"><a href="https://calendly.com/monicahmburu/one-on-one" target="_blank" class="btn" style="width:100%;display:flex">Book a scoping call →</a></div><p class="price-cta-note">30 minutes to confirm scope and hours</p></div>
+      </div>
+      <div class="price-card retainer reveal">
+        <div class="price-card-header"><div class="price-badge retainer">⬡ Retainer</div><h3>Maintain systems</h3><p class="price-card-sub">Monthly bookkeeping, reporting, and workflow oversight.</p></div>
+        <div class="price-amount"><div style="display:flex;align-items:baseline;gap:0.35rem"><span class="price-num">$10</span><span class="price-per">/ hour</span></div><span class="price-note">Estimated monthly hours, billed on actuals</span></div>
+        <div class="price-body"><span class="price-lbl">Finance</span><ul class="price-items"><li><div class="p-check">✓</div><span>Monthly bookkeeping</span></li><li><div class="p-check">✓</div><span>P&amp;L, cash flow, balance sheet</span></li><li><div class="p-check">✓</div><span>Dashboard updates</span></li><li><div class="p-check">✓</div><span>AP/AR tracking</span></li></ul><span class="price-lbl">Operations</span><ul class="price-items"><li><div class="p-check">✓</div><span>Workflow maintenance</span></li><li><div class="p-check">✓</div><span>SOP updates</span></li><li><div class="p-check">✓</div><span>Monthly reporting</span></li></ul><div class="price-scope"><p><strong>What it means:</strong> Agreed scope each month. Not unlimited. Not every task. The agreed scope.</p></div><div class="price-cta"><a href="https://calendly.com/monicahmburu/one-on-one" target="_blank" class="btn" style="width:100%;display:flex">Book a discovery call →</a></div><p class="price-cta-note">30 minutes to confirm scope</p></div>
+      </div>
+    </div>
+    <div class="pricing-bridge reveal"><span class="pb-icon">⟶</span><div class="pb-text"><strong>How they connect</strong><p>Project builds the system. Retainer keeps it accurate and current. Most clients do both.</p></div></div>
+  </div></div>
+
+  <div class="process-section"><div class="wrap">
+    <span class="eyebrow reveal">How it works</span>
+    <h2 class="reveal">From first call<br><em>to operational.</em></h2>
+    <div class="process-split">
+      <div><div class="process-steps">
+        <div class="proc-row reveal"><div class="proc-circle">1</div><div class="proc-body"><div class="proc-type project">Project</div><h3>Audit</h3><p>Map your current books, workflows, tools, and gaps. See the whole picture first.</p></div></div>
+        <div class="proc-row reveal"><div class="proc-circle">2</div><div class="proc-body"><div class="proc-type project">Project</div><h3>Build</h3><p>Clean books. Design workflows. Build dashboards. Automate repetitive tasks.</p></div></div>
+        <div class="proc-row reveal"><div class="proc-circle">3</div><div class="proc-body"><div class="proc-type project">Project</div><h3>Hand over</h3><p>Test the systems. Document everything. Your team can operate independently.</p></div></div>
+        <div class="proc-row reveal"><div class="proc-circle">4</div><div class="proc-body"><div class="proc-type retainer">Retainer</div><h3>Maintain</h3><p>Monthly reports. Workflow updates. Systems adapt as you grow.</p></div></div>
+      </div></div>
+      <div class="process-right reveal">
+        <span class="process-right-lbl">Real outcomes</span>
+        <h3>What this has produced<br><em>in practice</em></h3>
+        <div class="p-stat"><div class="p-stat-num">20 hrs</div><div class="p-stat-strong">Freed per week</div><div class="p-stat-desc">Senior staff reporting time automated. Hours recovered, not cut.</div></div>
+        <div class="p-stat"><div class="p-stat-num">$500K+</div><div class="p-stat-strong">Investor interest</div><div class="p-stat-desc">Clean financial models across 10+ companies. Data credibility matters.</div></div>
+        <div class="p-stat"><div class="p-stat-num">1,000+</div><div class="p-stat-strong">Records organised</div><div class="p-stat-desc">Client data systemised for instant access and accurate reporting.</div></div>
+        <a href="javascript:void(0)" onclick="return show('work')" class="btn-inv" style="width:100%;display:flex;margin-top:1rem">See all work →</a>
+      </div>
+    </div>
+  </div></div>
+
+  <div class="filter-section"><div class="wrap">
+    <span class="eyebrow reveal">Right fit and wrong fit</span>
+    <h2 class="reveal">Worth knowing before<br><em>we talk.</em></h2>
+    <div class="filter-grid reveal">
+      <div class="filter-card yes"><span class="filter-lbl">✦ Right fit</span><ul class="filter-list"><li><span>✓</span><span>Revenue is real but finances are messy</span></li><li><span>✓</span><span>Remote team of 3–15 with no documented workflows</span></li><li><span>✓</span><span>Founder doing too much coordination</span></li><li><span>✓</span><span>Tools exist but aren't connected</span></li><li><span>✓</span><span>Ready to hand off operational structure</span></li></ul></div>
+      <div class="filter-card no"><span class="filter-lbl">✗ Not right fit</span><ul class="filter-list"><li><span>✗</span><span>Needs full-time or unlimited scope</span></li><li><span>✗</span><span>Needs a CPA or tax filing</span></li><li><span>✗</span><span>Expects task execution without documentation</span></li><li><span>✗</span><span>Can't share access to books and tools</span></li></ul></div>
+    </div>
+  </div></div>
+
+  <div class="testi-section"><div class="wrap">
+    <span class="eyebrow reveal">From people I've worked with</span>
+    <h2 class="reveal">Real feedback from<br><em>real work.</em></h2>
+    <div class="testi-grid">
+      <div class="testi-card reveal"><div class="stars">★★★★★</div><p class="testi-q">"Receipt tracking was a mess. She structured it so everything is now traceable month to month — no extra effort from us."</p><div class="testi-div"></div><div class="testi-name">Sarah M., Operations Manager</div><div class="testi-co">Target Mart Limited</div></div>
+      <div class="testi-card reveal"><div class="stars">★★★★★</div><p class="testi-q">"We'd miss insurance renewals because tracking was manual. Now renewals are automated — we don't touch it."</p><div class="testi-div"></div><div class="testi-name">Colleague</div><div class="testi-co">Aspire Lending Limited</div></div>
+      <div class="testi-card reveal"><div class="stars">★★★★★</div><p class="testi-q">"We needed investor-ready reports fast. She cleaned the data, built the models, and we had everything presentation-ready in days."</p><div class="testi-div"></div><div class="testi-name">Founder</div><div class="testi-co">Pitch Investors</div></div>
+    </div>
+  </div></div>
+
+  <div class="home-cta-section"><div class="wrap"><div class="home-cta-inner reveal">
+    <span class="eyebrow">Ready to start?</span>
+    <h2>Book a free call.<br><em>30 minutes. Then you decide.</em></h2>
+    <p>Current situation reviewed. Scope confirmed. Work starts within 48 hours if it's the right fit.</p>
+    <div class="cta-btns"><a href="https://calendly.com/monicahmburu/one-on-one" target="_blank" class="btn-inv" style="font-size:0.9rem;padding:1rem 2rem">Book your call →</a><a href="mailto:monicah.mburu@zohomail.com" class="btn-ghost-inv">Email me</a></div>
+    <div class="final-creds">
+      <span class="cred-item"><span class="cred-dot"></span>$10/hour</span>
+      <span class="cred-item"><span class="cred-dot"></span>MSc Financial Engineering</span>
+      <span class="cred-item"><span class="cred-dot"></span>Virtually Versed trained</span>
+      <span class="cred-item"><span class="cred-dot"></span>Remote worldwide</span>
+    </div>
+  </div></div></div>
+</div>
+
+<!-- ═══════════════ ABOUT ═══════════════ -->
+<div id="page-about" class="page">
+  <div class="about-hero"><div class="about-hero-inner">
+    <div class="about-intro-text">
+      <span class="eyebrow">About me</span>
+      <h1>Obsessed with<br><em>fixing broken systems.</em></h1>
+      <p style="margin-top:1.25rem">I genuinely like untangling messy spreadsheets and fixing broken processes. That's just how my brain works.</p>
+      <p>I studied Economics and Mathematics because I wanted to know what numbers reveal that words don't. That led to a career in financial analysis, bookkeeping, and operations. I catch discrepancies other people scroll past.</p>
+      <p>I'm completing my <strong>MSc in Financial Engineering at WorldQuant University</strong> and hold five certifications in finance and data analytics.</p>
+      <div class="vv-callout">
+        <div class="vv-callout-icon">📚</div>
+        <div class="vv-callout-body">
+          <strong>Virtually Versed bootcamp — June 15–29</strong>
+          <p>Operations training focused on systems thinking, processes that scale, and operational infrastructure. Two weeks intensive on operations for remote-first teams.</p>
+        </div>
+      </div>
+      <div style="display:flex;gap:0.75rem;margin-top:2rem;flex-wrap:wrap"><a href="https://calendly.com/monicahmburu/one-on-one" target="_blank" class="btn">Book a call</a><a href="javascript:void(0)" onclick="return show('contact')" class="btn-ghost">Get in touch</a></div>
+    </div>
+    <div>
+      <figure class="photo-card">
+        <img src="https://lh3.googleusercontent.com/d/10KcYq3HJd_FPOkHjxR6sH8PXcxGq1NoY" alt="Monicah Mburu">
+        <figcaption class="photo-meta"><p>Finance analyst & operations specialist</p></figcaption>
+      </figure>
+    </div>
+  </div></div>
+
+  <div class="personality-section"><div class="wrap">
+    <span class="eyebrow reveal">How this shows up</span>
+    <h2 class="reveal">Detail-obsessed.<br><em>Systems-focused.</em></h2>
+    <div class="personality-grid">
+      <div class="personality-text reveal">
+        <p>When I take on work, I try to understand how your business actually runs, not how it should run.</p>
+        <p>When something breaks, I trace it to the root. I fix the structural problem, not just the symptom. Then I document it so it doesn't break again.</p>
+        <p>Working with me isn't transactional. I get invested in how your systems actually function.</p>
+      </div>
+      <div class="reveal"><div class="trait-list">
+        <div class="trait-item"><div class="trait-num">01</div><div class="trait-text"><h4>Detail that surfaces problems</h4><p>The discrepancy nobody else noticed. The workflow that fails every third week. These get identified early.</p></div></div>
+        <div class="trait-item"><div class="trait-num">02</div><div class="trait-text"><h4>Proactive communication</h4><p>Status updates on time. Issues get flagged before they escalate.</p></div></div>
+        <div class="trait-item"><div class="trait-num">03</div><div class="trait-text"><h4>Systems thinking</h4><p>Every deliverable connects to how your business operates. The goal is always infrastructure that compounds.</p></div></div>
+        <div class="trait-item"><div class="trait-num">04</div><div class="trait-text"><h4>Operates independently</h4><p>A clear scope and clear goals are enough. What comes back is finished work.</p></div></div>
+      </div></div>
+    </div>
+    <div style="margin-top:3.5rem">
+      <span class="eyebrow reveal" style="margin-bottom:1.25rem">A few photos</span>
+      <div class="photo-row reveal">
+        <div class="photo-sm"><img src="https://lh3.googleusercontent.com/d/1S2aDkK-6E0L6aCvYkcFJnLYoB-iw9X8m" alt="Photo 1"></div>
+        <div class="photo-sm"><img src="https://lh3.googleusercontent.com/d/16RigImOarQ--NpYr2YvF4s4s5T1_9sRh" alt="Photo 2"></div>
+        <div class="photo-sm"><img src="https://lh3.googleusercontent.com/d/12E6mwV2VSvBw0Fedx_rOnbsNNv1ob_eD" alt="Photo 3"></div>
+      </div>
+    </div>
+  </div></div>
+
+  <div class="timeline-section"><div class="wrap">
+    <span class="eyebrow reveal">Work history</span>
+    <h2 class="reveal">Where this comes from</h2>
+    <div class="tl-list">
+      <div class="tl-row reveal"><div class="tl-date"><strong>Mar 2025 – Now</strong><span>Current</span></div><div class="tl-body"><div class="tl-co">Aspire Lending Ltd.</div><div class="tl-role">Admin & Accounts Assistant</div><div class="tl-desc"><ul><li><strong>Reporting:</strong> Streamlined weekly reporting — freed 10 hours per week, made operations 20% faster.</li><li><strong>Data:</strong> Managed 1,000+ client files ensuring accuracy and access.</li><li><strong>Finance:</strong> Daily expense posting and regular reconciliations.</li><li><strong>Client relations:</strong> Main point of contact for email and calls.</li></ul></div><div class="tl-pills"><span class="pill">20% faster ops</span><span class="pill">10 hrs/week freed</span><span class="pill">1,000+ files structured</span></div></div></div>
+      <div class="tl-row reveal"><div class="tl-date"><strong>Mar – Sep 2024</strong><span>6 months</span></div><div class="tl-body"><div class="tl-co">Pitch Investors</div><div class="tl-role">Accountant & Financial Analyst</div><div class="tl-desc"><ul><li><strong>Modelling:</strong> DCF valuations, scenario forecasts, and variance analysis for 10+ companies.</li><li><strong>Systems:</strong> Full-cycle bookkeeping from scratch — invoicing, billing, payroll, and reconciliations.</li></ul></div><div class="tl-pills"><span class="pill">$500K+ investor interest</span><span class="pill">30% better forecasting</span><span class="pill">60% fewer discrepancies</span></div></div></div>
+      <div class="tl-row reveal"><div class="tl-date"><strong>Jul – Dec 2023</strong><span>6 months</span></div><div class="tl-body"><div class="tl-co">Target Mart Limited</div><div class="tl-role">Finance Intern</div><div class="tl-desc"><ul><li><strong>Cash flow:</strong> Managed AP/AR workflows ensuring timely payments and healthy vendor relationships.</li><li><strong>Collections:</strong> Analysed aging reports and reduced outstanding receivables by 25%.</li><li><strong>Compliance:</strong> End-to-end tax filing at 100% accuracy.</li></ul></div><div class="tl-pills"><span class="pill">30% cash improvement</span><span class="pill">25% fewer unpaid invoices</span><span class="pill">100% compliance</span></div></div></div>
+    </div>
+  </div></div>
+
+  <section style="background:var(--cream)"><div class="wrap">
+    <span class="eyebrow reveal">Education</span>
+    <h2 class="reveal">Degrees and training</h2>
+    <div class="edu-grid">
+      <div class="edu-card reveal"><div class="edu-yr">2025 – Present</div><div class="edu-deg">MSc Financial Engineering</div><div class="edu-school">WorldQuant University</div></div>
+      <div class="edu-card reveal"><div class="edu-yr">2019 – 2024</div><div class="edu-deg">BA Economics & Mathematics</div><div class="edu-school">Kenyatta University</div></div>
+      <div class="edu-card reveal"><div class="edu-yr">2024</div><div class="edu-deg">CPA Foundation Level</div><div class="edu-school">KASNEB</div></div>
+      <div class="edu-card reveal"><div class="edu-yr">2024</div><div class="edu-deg">ALX Virtual Assistant Certificate</div><div class="edu-school">ALX Africa</div></div>
+    </div>
+    <div style="margin-top:3.5rem">
+      <span class="eyebrow reveal">Certifications</span>
+      <h2 class="reveal" style="font-size:clamp(1.4rem,2.5vw,1.8rem)">Five verifiable credentials</h2>
+      <div class="certs-grid">
+        <div class="cert-card reveal"><span class="cert-ico">🔵</span><div class="cert-name">Google Data Analytics</div><div class="cert-by">Google / Coursera</div><a href="https://drive.google.com/file/d/1eV1XLa37qMtrEaQgWXXDGt8Q2zpMDPt_/view?usp=drive_link" target="_blank" class="cert-link">View →</a></div>
+        <div class="cert-card reveal"><span class="cert-ico">🟦</span><div class="cert-name">IBM Data Science Practitioner</div><div class="cert-by">IBM SkillsBuild</div><a href="https://drive.google.com/file/d/1EuWeycAmoJEgc11TI1aGlCZGCvfBMTNX/view?usp=sharing" target="_blank" class="cert-link">View →</a></div>
+        <div class="cert-card reveal"><span class="cert-ico">🔴</span><div class="cert-name">Business Analytics with Excel</div><div class="cert-by">Johns Hopkins / Coursera</div><a href="https://drive.google.com/file/d/1vZOhSpMAOLMOuHk5kI8AyNrZU-CaRlo1/view?usp=sharing" target="_blank" class="cert-link">View →</a></div>
+        <div class="cert-card reveal"><span class="cert-ico">🟢</span><div class="cert-name">Intuit Bookkeeping</div><div class="cert-by">Intuit</div><span class="cert-link" style="color:var(--text3);cursor:default">Link soon</span></div>
+        <div class="cert-card reveal"><span class="cert-ico">🏦</span><div class="cert-name">CFI Corporate Finance</div><div class="cert-by">CFI</div><span class="cert-link" style="color:var(--text3);cursor:default">Link soon</span></div>
+      </div>
+    </div>
+  </div></section>
+</div>
+
+<!-- ═══════════════ SERVICES ═══════════════ -->
+<div id="page-services" class="page">
+  <div class="svc-hero"><div class="wrap">
+    <span class="eyebrow">Services</span>
+    <h1>Finance, operations, and admin.<br><em>One rate throughout.</em></h1>
+    <p class="sub">Everything is $10/hour — projects or retainers. Scope agreed upfront.</p>
+  </div></div>
+  <section><div class="wrap"><div class="svc-grid">
+    <div class="svc-card reveal"><div class="svc-ico">📒</div><h3>Bookkeeping</h3><span class="svc-tag">Always current</span><p>Books reconciled so your financial picture is never weeks out of date.</p><ul class="svc-list"><li>Monthly reconciliation</li><li>AP/AR management</li><li>Payroll support</li><li>QuickBooks, Xero, Zoho, Sage</li></ul></div>
+    <div class="svc-card reveal"><div class="svc-ico">📊</div><h3>Reporting & dashboards</h3><span class="svc-tag">Live data</span><p>Stop compiling reports manually. Dashboards pull live data. You see what you need.</p><ul class="svc-list"><li>Excel dashboards</li><li>Budget tracking</li><li>Financial modelling</li><li>Investor reports</li></ul></div>
+    <div class="svc-card reveal"><div class="svc-ico">⚡</div><h3>Workflow automation</h3><span class="svc-tag">Repetitive tasks that run themselves</span><p>Identify bottlenecks. Automate them. Document so it stays fixed.</p><ul class="svc-list"><li>Excel macros</li><li>Zapier & Make workflows</li><li>Google Workspace automation</li><li>Process documentation</li></ul></div>
+    <div class="svc-card reveal"><div class="svc-ico">🗓️</div><h3>Operations systems</h3><span class="svc-tag">Structure that holds</span><p>Inbox management. Calendar coordination. Project tracking. Infrastructure so the founder isn't the bottleneck.</p><ul class="svc-list"><li>Inbox management</li><li>Calendar architecture</li><li>Meeting coordination</li><li>Project tracking</li></ul></div>
+    <div class="svc-card reveal"><div class="svc-ico">🔍</div><h3>Research & intelligence</h3><span class="svc-tag">Context for decisions</span><p>Prospect research. Market research. CRM setup. Data structured before it gets to you.</p><ul class="svc-list"><li>Prospect research</li><li>Market analysis</li><li>CRM data entry</li><li>LinkedIn outreach prep</li></ul></div>
+    <div class="svc-card reveal"><div class="svc-ico">🎨</div><h3>Documents & presentations</h3><span class="svc-tag">Polished deliverables</span><p>Reports and decks formatted so the inside matches the outside. Investor materials that don't undercut your data.</p><ul class="svc-list"><li>Canva presentations</li><li>Document templates</li><li>Data visualisation</li><li>Pitch deck layout</li></ul></div>
+  </div></div></section>
+  <section style="background:var(--warm)"><div class="wrap">
+    <span class="eyebrow reveal">Tools I use</span>
+    <h2 class="reveal">Across projects and retainers</h2>
+    <div class="tools-grid">
+      <div class="tool-card reveal"><span class="tool-ico">📈</span><div class="tool-name">Excel</div><div class="tool-cat">Dashboards · VBA · Analysis</div></div>
+      <div class="tool-card reveal"><span class="tool-ico">🟦</span><div class="tool-name">QuickBooks</div><div class="tool-cat">Bookkeeping</div></div>
+      <div class="tool-card reveal"><span class="tool-ico">🟢</span><div class="tool-name">Xero</div><div class="tool-cat">Invoicing · Reconciliation</div></div>
+      <div class="tool-card reveal"><span class="tool-ico">📘</span><div class="tool-name">Zoho Books</div><div class="tool-cat">Accounting</div></div>
+      <div class="tool-card reveal"><span class="tool-ico">🪨</span><div class="tool-name">Sage</div><div class="tool-cat">Financial management</div></div>
+      <div class="tool-card reveal"><span class="tool-ico">⚡</span><div class="tool-name">Zapier / Make</div><div class="tool-cat">Automation</div></div>
+      <div class="tool-card reveal"><span class="tool-ico">📧</span><div class="tool-name">Google Workspace</div><div class="tool-cat">Inbox · Calendar · Docs</div></div>
+      <div class="tool-card reveal"><span class="tool-ico">🗒️</span><div class="tool-name">Notion</div><div class="tool-cat">SOPs · Tracking</div></div>
+      <div class="tool-card reveal"><span class="tool-ico">📋</span><div class="tool-name">Trello / Asana</div><div class="tool-cat">Task management</div></div>
+      <div class="tool-card reveal"><span class="tool-ico">📊</span><div class="tool-name">Power BI</div><div class="tool-cat">Dashboards</div></div>
+    </div>
+  </div></section>
+  <section><div class="wrap" style="text-align:center">
+    <h2 class="reveal">Not sure what fits?</h2>
+    <p class="sub reveal" style="margin:0.75rem auto 2rem;text-align:center;max-width:440px">The discovery call figures it out. 30 minutes, then you know what we'd build.</p>
+    <a href="https://calendly.com/monicahmburu/one-on-one" target="_blank" class="btn reveal">Book a free call →</a>
+  </div></section>
+</div>
+
+<!-- ═══════════════ WORK SAMPLES ═══════════════ -->
+<div id="page-work" class="page">
+  <div class="ws-hero"><div class="wrap">
+    <span class="eyebrow">Work samples</span>
+    <h1>Five real projects.<br><em>Real outcomes.</em></h1>
+    <p class="sub">What the work looked like. What changed. What it produced.</p>
+  </div></div>
+
+  <section style="background:var(--cream)"><div class="wrap"><div class="work-list">
+
+    <!-- ── CASE 1 ── -->
+    <div class="work-card reveal">
+      <div class="work-card-header">
+        <span class="we-tag tag-d">Operations · Simulated</span>
+        <h3>CEO calendar from 47 meetings to 1 system</h3>
+        <div class="we-outcome-pills"><span class="we-outcome-pill">47 meetings → structured</span><span class="we-outcome-pill">3 tools → 1 calendar</span><span class="we-outcome-pill">Focus time protected</span><span class="we-outcome-pill">5 SOPs live</span></div>
+      </div>
+      <div class="work-card-body"><div class="we-cols">
+        <div>
+          <span class="we-lbl">The problem</span>
+          <p class="we-text">Maya Patel runs a 15-person B2B SaaS agency. Her calendar was chaos. 47 meetings scattered across Gmail, Slack, and paper. Three calendar tools in use. No meeting prep. Investors frustrated by missed check-ins. Back-to-backs with no buffer.</p>
+          <span class="we-lbl" style="margin-top:1.25rem;display:block">What got built</span>
+          <ul class="we-steps"><li>Calendar audit — meetings categorised, time allocation analysed</li><li>New system with colour-coding, protected blocks, scheduling rules</li><li>Scheduling workflow — Google Form for requests, authority levels defined</li><li>Standardised 1-on-1 agenda for 5 direct reports</li><li>Migrated from 3 tools to Google Calendar (single source of truth)</li></ul>
+          <div class="we-chips"><span class="we-chip">Google Calendar</span><span class="we-chip">Google Forms</span><span class="we-chip">Notion</span><span class="we-chip">Google Sheets</span></div>
+        </div>
+        <div>
+          <span class="we-lbl">Results</span>
+          <div class="we-result-box"><div class="we-result-lbl">Outcome</div><div class="we-pills"><span class="we-pill">47 meetings → system</span><span class="we-pill">3 tools → 1 calendar</span><span class="we-pill">Focus time protected daily</span><span class="we-pill">5 SOPs operational</span></div></div>
+          <p class="we-text" style="margin-top:1rem">Maya moved from reactive scheduling to intentional time ownership. Investor check-ins no longer missed. Co-founder bookings now go through approval. The system runs without daily babysitting.</p>
+          <div class="we-files">
+            <a href="https://docs.google.com/document/d/1bDrGI8S5iUOxE8wL_2-8HxxBBWp6d42IPkOPMeIBNkg/edit?usp=sharing" target="_blank" class="we-file-link"><span>📄</span> Calendar architecture</a>
+            <a href="https://www.notion.so/Calendar-Control-Center-367ff603f6d080bdb1e9c9054528e2fd?source=copy_link" target="_blank" class="we-file-link"><span>📋</span> Control center</a>
+          </div>
+        </div>
+      </div></div>
+    </div>
+
+    <!-- ── CASE 2 ── -->
+    <div class="work-card reveal">
+      <div class="work-card-header">
+        <span class="we-tag tag-a">Finance · Project</span>
+        <h3>From scattered data to $500K in investor interest</h3>
+        <div class="we-outcome-pills"><span class="we-outcome-pill">$500K+ investor interest</span><span class="we-outcome-pill">40% higher engagement</span><span class="we-outcome-pill">30% better forecasting</span></div>
+      </div>
+      <div class="work-card-body"><div class="we-cols">
+        <div>
+          <span class="we-lbl">The gap</span>
+          <p class="we-text">Ten businesses. Financial data spread across different formats. No standardised structure. No investor-ready outputs. The revenue and potential existed. The architecture to present it credibly did not.</p>
+          <span class="we-lbl" style="margin-top:1.25rem;display:block">What got built</span>
+          <ul class="we-steps"><li>Financial data cleaned and standardised across all 10</li><li>DCF valuation models, scenario forecasts, variance analysis for each</li><li>10+ investor-ready proposals and pitch decks</li><li>Findings presented to investors directly from the models</li></ul>
+          <div class="we-chips"><span class="we-chip">Excel</span><span class="we-chip">DCF Modelling</span><span class="we-chip">Scenario analysis</span></div>
+        </div>
+        <div>
+          <span class="we-lbl">Results</span>
+          <div class="we-result-box"><div class="we-result-lbl">Outcome</div><div class="we-pills"><span class="we-pill">$500K+ investor interest</span><span class="we-pill">40% higher engagement</span><span class="we-pill">30% better forecasting</span></div></div>
+          <p class="we-text" style="margin-top:1rem">Investors responded to data clarity, not just business case. Clean models produced credibility that general pitches don't.</p>
+        </div>
+      </div></div>
+    </div>
+
+    <!-- ── CASE 3 ── -->
+    <div class="work-card reveal">
+      <div class="work-card-header">
+        <span class="we-tag tag-b">Automation · Project</span>
+        <h3>Weekly reporting: 20 hours freed per week</h3>
+        <div class="we-outcome-pills"><span class="we-outcome-pill">40% faster reporting</span><span class="we-outcome-pill">20 hrs/week freed</span><span class="we-outcome-pill">900+ files organised</span></div>
+      </div>
+      <div class="work-card-body"><div class="we-cols">
+        <div>
+          <span class="we-lbl">The problem</span>
+          <p class="we-text">Senior staff manually compiling weekly reports. Pulling from multiple sources. Reformatting. Verifying. Hours spent on a process producing identical output every time. Nobody had identified it as a system problem.</p>
+          <span class="we-lbl" style="margin-top:1.25rem;display:block">What got built</span>
+          <ul class="we-steps"><li>Reporting process mapped — exact time loss points identified</li><li>Workflow redesigned — data pulls automated, formats standardised</li><li>Filing system built for 900+ loan files</li><li>Full process documented as SOP — any team member can maintain it</li></ul>
+          <div class="we-chips"><span class="we-chip">Excel</span><span class="we-chip">Process mapping</span><span class="we-chip">Automation</span></div>
+        </div>
+        <div>
+          <span class="we-lbl">Results</span>
+          <div class="we-result-box"><div class="we-result-lbl">Outcome</div><div class="we-pills"><span class="we-pill">40% faster reporting</span><span class="we-pill">20 hrs/week freed</span><span class="we-pill">900+ files structured</span></div></div>
+          <p class="we-text" style="margin-top:1rem">Same output. Time cost removed. Hours recovered from eliminating unnecessary manual work, not reduced output.</p>
+        </div>
+      </div></div>
+    </div>
+
+    <!-- ── CASE 4 ── -->
+    <div class="work-card reveal">
+      <div class="work-card-header">
+        <span class="we-tag tag-c">Finance · Project</span>
+        <h3>AP/AR controls rebuilt: 60% fewer payment issues</h3>
+        <div class="we-outcome-pills"><span class="we-outcome-pill">60% fewer discrepancies</span><span class="we-outcome-pill">40% fewer late payments</span><span class="we-outcome-pill">100% on-time payroll</span></div>
+      </div>
+      <div class="work-card-body"><div class="we-cols">
+        <div>
+          <span class="we-lbl">The problem</span>
+          <p class="we-text">Late payments accumulating. Petty cash out of balance. Invoicing slow — so cash collection was slow. Revenue existed. The controls to track and collect it consistently did not.</p>
+          <span class="we-lbl" style="margin-top:1.25rem;display:block">What got built</span>
+          <ul class="we-steps"><li>AP/AR tracking system with structured follow-up workflows</li><li>Daily petty cash reconciliation with documentation controls</li><li>Invoicing redesigned — issue to confirmation turnaround reduced</li><li>Payroll processing streamlined — 100% on-time every month</li></ul>
+          <div class="we-chips"><span class="we-chip">QuickBooks</span><span class="we-chip">Excel</span><span class="we-chip">Controls</span></div>
+        </div>
+        <div>
+          <span class="we-lbl">Results</span>
+          <div class="we-result-box"><div class="we-result-lbl">Outcome</div><div class="we-pills"><span class="we-pill">60% fewer discrepancies</span><span class="we-pill">40% fewer late payments</span><span class="we-pill">100% on-time payroll</span></div></div>
+          <p class="we-text" style="margin-top:1rem">Business didn't need more revenue. It needed better controls on revenue already coming in. Structural changes produced financial results without hiring.</p>
+        </div>
+      </div></div>
+    </div>
+
+    <!-- ── CASE 5 ── -->
+    <div class="work-card reveal">
+      <div class="work-card-header">
+        <span class="we-tag tag-d">Operations · Project → Retainer</span>
+        <h3>Founder removed from daily operations</h3>
+        <div class="we-outcome-pills"><span class="we-outcome-pill">12+ hrs/week reclaimed</span><span class="we-outcome-pill">Onboarding halved</span><span class="we-outcome-pill">8 SOPs live</span><span class="we-outcome-pill">Inbox at zero</span></div>
+      </div>
+      <div class="work-card-body"><div class="we-cols">
+        <div>
+          <span class="we-lbl">The problem</span>
+          <p class="we-text">Founder coordinating everything manually. 400+ unread emails. No documented processes. Every new hire required a personal walkthrough. Growth was increasing dependency, not reducing it.</p>
+          <span class="we-lbl" style="margin-top:1.25rem;display:block">What got built</span>
+          <ul class="we-steps"><li>Workflows audited — 8 critical processes identified</li><li>Step-by-step SOPs written for independent use</li><li>Google Workspace and Notion operating dashboard configured</li><li>Founder's inbox and calendar managed for 30 days while systems embedded</li></ul>
+          <div class="we-chips"><span class="we-chip">Google Workspace</span><span class="we-chip">Notion</span><span class="we-chip">SOP writing</span></div>
+        </div>
+        <div>
+          <span class="we-lbl">Results</span>
+          <div class="we-result-box"><div class="we-result-lbl">Outcome</div><div class="we-pills"><span class="we-pill">12+ hrs/week reclaimed</span><span class="we-pill">Onboarding halved</span><span class="we-pill">8 SOPs operational</span><span class="we-pill">Inbox at zero</span></div></div>
+          <p class="we-text" style="margin-top:1rem">Founder moved from reactive to intentional. New hires could onboard without founder involvement. Retainer keeps systems current as team grows.</p>
+        </div>
+      </div></div>
+    </div>
+
+  </div><!-- /work-list -->
+
+  <div style="margin-top:2.5rem;background:#fff;border:1px solid var(--ink-border);border-radius:var(--r);padding:2rem;text-align:center" class="reveal">
+    <h3 style="font-size:1.2rem;margin-bottom:0.45rem">Does any of this match your situation?</h3>
+    <p style="font-size:0.82rem;color:var(--text2);font-weight:300;margin-bottom:1.25rem">30 minutes. Direct conversation. What actually needs fixing.</p>
+    <div style="display:flex;gap:0.75rem;justify-content:center;flex-wrap:wrap">
+      <a href="https://calendly.com/monicahmburu/one-on-one" target="_blank" class="btn">Book a free call →</a>
+      <a href="mailto:monicah.mburu@zohomail.com" class="btn-ghost">Email</a>
+    </div>
+  </div>
+  </div></section>
+</div>
+
+<!-- ═══════════════ CONTACT ═══════════════ -->
+<div id="page-contact" class="page">
+  <div class="contact-hero"><div class="wrap">
+    <span class="eyebrow">Get in touch</span>
+    <h1>30 minutes to confirm<br>the right fit.</h1>
+    <p class="sub">Review current situation. Confirm scope. Decide together if it's a fit.</p>
+  </div></div>
+  <section style="background:var(--cream)"><div class="wrap"><div class="contact-grid">
+    <div>
+      <a href="mailto:monicah.mburu@zohomail.com" class="c-method reveal"><div class="c-ico">📧</div><div><div class="c-lbl">Email</div><div class="c-val">monicah.mburu@zohomail.com</div></div></a>
+      <a href="https://wa.me/254798498795" target="_blank" class="c-method reveal"><div class="c-ico">💬</div><div><div class="c-lbl">WhatsApp</div><div class="c-val">+254 798 498 795</div></div></a>
+      <a href="https://www.linkedin.com/in/monicahmburu/" target="_blank" class="c-method reveal"><div class="c-ico">💼</div><div><div class="c-lbl">LinkedIn</div><div class="c-val">linkedin.com/in/monicahmburu</div></div></a>
+      <div class="good-to-know reveal"><div class="gtn-title">Also</div><div class="gtn-items"><div>⏱ Responds within 24 hours</div><div>🌍 Remote — worldwide clients</div><div>📅 Free discovery call</div><div>💰 $10/hour founder rate</div><div>🔒 2 spots available</div></div></div>
+    </div>
+    <div>
+      <div class="book-card reveal">
+        <h3>Book a free discovery call</h3>
+        <p>30 minutes. Current situation reviewed. Scope confirmed. Work starts in 48 hours if it's the right fit.</p>
+        <div class="b-step"><div class="b-num">1</div><p>Pick a time on Calendly.</p></div>
+        <div class="b-step"><div class="b-num">2</div><p>Short intake form arrives about your current setup.</p></div>
+        <div class="b-step"><div class="b-num">3</div><p>30-minute call — engagement and scope confirmed together.</p></div>
+        <div class="b-step"><div class="b-num">4</div><p>If it's a fit — hours quoted and work begins in 48 hours.</p></div>
+        <a href="https://calendly.com/monicahmburu/one-on-one" target="_blank" class="btn" style="width:100%;display:flex;margin-top:1.5rem">Book your call →</a>
+      </div>
+    </div>
+  </div></div></section>
+</div>
+
+<footer>
+  <p>© 2026 Monicah Mburu · Operations & Finance Systems · $10/hr</p>
+  <div class="footer-links">
+    <a href="https://www.linkedin.com/in/monicahmburu/" target="_blank">LinkedIn</a>
+    <a href="https://wa.me/254798498795" target="_blank">WhatsApp</a>
+    <a href="mailto:monicah.mburu@zohomail.com">Email</a>
+  </div>
+</footer>
+
+<script>
+function loadDriveImages() {
+  document.querySelectorAll('img.drive-img[data-drive-id]').forEach(function(img) {
+    var id = img.getAttribute('data-drive-id');
+    if (!id || id === 'YOUR_FILE_ID') return;
+    var urls = [
+      'https://lh3.googleusercontent.com/d/' + id,
+      'https://drive.google.com/uc?export=view&id=' + id,
+      'https://drive.usercontent.google.com/download?id=' + id + '&export=view'
+    ];
+    var attempt = 0;
+    function tryNext() {
+      if (attempt >= urls.length) return;
+      var t = new Image();
+      t.onload = function() {
+        img.src = urls[attempt];
+        img.removeAttribute('data-drive-id');
+        img.addEventListener('click', function() { openLightbox(img.src); });
+      };
+      t.onerror = function() { attempt++; tryNext(); };
+      t.src = urls[attempt];
+    }
+    tryNext();
+  });
+}
+
+/* ── NAVIGATION ── */
+var pages = ['home','about','services','work','contact'];
+function show(id, push) {
+  if (push === undefined) push = true;
+  pages.forEach(function(p) {
+    var el = document.getElementById('page-' + p);
+    if (el) el.classList.remove('active');
+  });
+  document.querySelectorAll('[data-page]').forEach(function(a) { a.classList.remove('active'); });
+  var page = document.getElementById('page-' + id);
+  if (page) { page.classList.add('active'); window.scrollTo(0, 0); setTimeout(function() { runReveal(); loadDriveImages(); }, 80); }
+  document.querySelectorAll('[data-page="' + id + '"]').forEach(function(a) { a.classList.add('active'); });
+  if (push) history.pushState({ page: id }, '', '#' + id);
+  closeMob();
+  return false;
+}
+function runReveal() {
+  var els = document.querySelectorAll('.page.active .reveal:not(.on)');
+  if (!els.length) return;
+  var obs = new IntersectionObserver(function(entries) {
+    entries.forEach(function(e) { if (e.isIntersecting) { e.target.classList.add('on'); obs.unobserve(e.target); } });
+  }, { threshold: 0.05, rootMargin: '0px 0px -10px 0px' });
+  els.forEach(function(el) { obs.observe(el); });
+}
+
+/* ── LIGHTBOX ── */
+function openLightbox(src) {
+  document.getElementById('lightbox-img').src = src;
+  document.getElementById('lightbox').classList.add('open');
+  document.body.style.overflow = 'hidden';
+}
+function closeLightbox() {
+  document.getElementById('lightbox').classList.remove('open');
+  document.body.style.overflow = '';
+}
+document.addEventListener('keydown', function(e) { if (e.key === 'Escape') closeLightbox(); });
+
+/* ── INIT ── */
+window.addEventListener('popstate', function(e) {
+  var id = (e.state && e.state.page) || location.hash.replace('#', '') || 'home';
+  if (pages.indexOf(id) !== -1) show(id, false);
+});
+window.addEventListener('DOMContentLoaded', function() {
+  var hash = location.hash.replace('#', '');
+  show((pages.indexOf(hash) !== -1) ? hash : 'home', false);
+  setTimeout(function() { runReveal(); loadDriveImages(); }, 120);
+});
+window.addEventListener('scroll', function() {
+  var n = document.getElementById('nav');
+  if (n) n.classList.toggle('solid', window.scrollY > 30);
+}, { passive: true });
+
+/* ── MOBILE NAV ── */
+var ham = document.getElementById('ham');
+var mob = document.getElementById('mob');
+function closeMob() { if (mob) mob.classList.remove('open'); }
+if (ham && mob) {
+  ham.addEventListener('click', function(e) { e.stopPropagation(); mob.classList.toggle('open'); });
+  document.addEventListener('click', function(e) { if (mob.classList.contains('open') && !mob.contains(e.target) && !ham.contains(e.target)) { closeMob(); } });
+  document.addEventListener('touchstart', function(e) { if (mob.classList.contains('open') && !mob.contains(e.target) && !ham.contains(e.target)) { closeMob(); } }, { passive: true });
+}
+</script>
+</body>
+</html>
